@@ -109,24 +109,24 @@ include 'includes/cabecalho.php';
 ?>
 
 <form id="formulario" class="form" method="post" action="">
-    <label for="idade">Idade: </label>
-    <input type="number" name="idade" id="idade">
+    <label class="rotulo" for="idade">Idade: </label>
+    <input type="number" name="idade" id="idade" class="campo">
 
-    <label for="caixaCheck">Estudante?: </label>
-    <input type="checkbox" name="caixaCheck" id="caixaCheck">
+    <label class="rotulo" for="caixaCheck">Estudante?: </label>
+    <input type="checkbox" name="caixaCheck" id="caixaCheck" class="campoCheck">
 
     <p id="aviso" class="hide">Apresente a carteirinha</p>
 
-    <label for="sessao">Sessão:</label>
-    <select name="sessao" id="sessao">
+    <label class="rotulo" for="sessao">Sessão:</label>
+    <select name="sessao" id="sessao" class="selecao">
         <option value="selecione">Selecione</option>
         <option value="sessao2D">2D</option>
         <option value="sessao3D">3D</option>
         <option value="vip">VIP</option>
     </select>
 
-    <label for="class">Classificação do filme:</label>
-    <select name="class" id="class">
+    <label class="rotulo" for="class">Classificação do filme:</label>
+    <select name="class" id="class" class="selecao">
         <option value="selecione">Selecione</option>
         <option value="livre">Livre</option>
         <option value="10">10</option>
@@ -136,8 +136,8 @@ include 'includes/cabecalho.php';
         <option value="18">18</option>
     </select>
 
-    <label for="dia">Dia da semana:</label>
-    <select name="dia" id="dia">
+    <label class="rotulo" for="dia">Dia da semana:</label>
+    <select name="dia" id="dia" class="selecao">
         <option value="selecione">Selecione</option>
         <option value="segunda">Segunda-Feira</option>
         <option value="terca">Terça-Feira</option>
@@ -148,19 +148,21 @@ include 'includes/cabecalho.php';
         <option value="domingo">Domingo</option>
     </select>
  
-    <label for="comboCheck">Deseja combo:</label>
-    <input type="checkbox" name="comboCheck" id="comboCheck">
+    <label class="rotulo" for="comboCheck">Deseja combo:</label>
+    <input type="checkbox" name="comboCheck" id="comboCheck" class="campoCheck">
 
-    <label for="ingresso">Quantidade de ingressos:</label>
-    <input type="number" name="ingresso" id="ingresso">
+    <label class="rotulo" for="ingresso">Quantidade de ingressos:</label>
+    <input type="number" name="ingresso" id="ingresso" class="campo">
 
-    <button type="submit" id="botao" value="enviar" name="botao">Enviar</button>
-</form>
+    <button type="submit" id="botao" value="enviar" name="botao" class="button">Enviar</button>
 
-<div id="res" class="<?= $tipo_resultado ?>">
+    <div id="res" class="<?= $tipo_resultado ?>">
     <?php
      echo $resultado;
     ?>
 
 </div>
+</form>
+
+
 <?php include 'includes/rodape.php'; ?>
